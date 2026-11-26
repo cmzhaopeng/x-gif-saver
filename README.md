@@ -6,7 +6,7 @@
 
 ## 下载
 
-`dist/` 目录里是编好的程序：
+到 [Releases 页面](https://github.com/cmzhaopeng/x-gif-saver/releases/latest) 下载编好的程序：
 
 | 系统 | 文件 |
 |---|---|
